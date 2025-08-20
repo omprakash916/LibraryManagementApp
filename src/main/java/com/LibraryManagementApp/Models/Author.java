@@ -1,5 +1,5 @@
 package com.LibraryManagementApp.Models;
 
-public enum Author {
-
+public class Author {
+	
 }
